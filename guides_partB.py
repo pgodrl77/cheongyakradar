@@ -42,7 +42,7 @@ GUIDES_B = [
 <h2>입주 지정 기간: 잔금과 등기</h2>
 <p>입주 안내문에 나온 기간에 잔금 30%를 치르고 소유권 이전 등기를 합니다. 이때 대출 한도와 취득세가 한꺼번에 현실이 됩니다. 미리 계산해 둔 사람과 아닌 사람의 차이가 가장 크게 나는 구간입니다.</p>
 
-<p>잔금 때 낼 세금은 <a href="../tax.html">취득세 계산기</a>, 중도금 이자 부담은 <a href="../interest.html">중도금 이자 계산기</a>, 잔금대출 한도는 <a href="../dsr.html">DSR 계산기</a>로 확인할 수 있습니다. 다음 청약 일정은 <a href="../calendar.html">청약 달력</a>에 있습니다.</p>"""
+<p>잔금 때 낼 세금은 <a href="../tax.html">취득세 계산기</a>, 중도금 이자 부담은 <a href="../interest.html">중도금 이자 계산기</a>, 잔금대출 한도는 <a href="../dsr.html">DSR 계산기</a>로 확인할 수 있습니다. 잔금일이 취득일이 되는 이유와 생애최초·출산 감면 조건은 <a href="apt-acquisition-tax.html">분양 아파트 취득세</a>에 정리했습니다. 다음 청약 일정은 <a href="../calendar.html">청약 달력</a>에 있습니다.</p>"""
 },
 {
 "slug": "jungdogeum-loan",
