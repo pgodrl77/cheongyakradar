@@ -82,3 +82,6 @@
 | 2026-12-08 | 기관추천 특별공급 (14일차) | https://cheongyakkok.com/guide/gigwan-chuchun.html | 0 | 0 | - (28일 표에 해당 검색어 없음, 전체 1행) |
 | 2026-12-09 | 청약 신청 방법 (7일차) | https://cheongyakkok.com/guide/apply-how-to.html | 0 | 0 | - (28일 표에 해당 검색어 없음, 전체 1행) |
 | 2026-12-09 | 도시근로자 월평균소득 (14일차) | https://cheongyakkok.com/guide/urban-worker-income.html | 0 | 0 | - (28일 표에 해당 검색어 없음, 전체 1행) |
+| 2026-12-10 | 분양가상한제 | 분양가상한제 적용지역 2026·분양가상한제 강남 서초 송파 용산·공공택지 분양가상한제·기본형건축비 232만8천원·분양가상한제 거주의무 | - | - | - | /guide/resale-ban.html | 새 글(보충 주제) — 서치 콘솔 조회됨(크롬 확장): 속성 sc-domain:cheongyakkok.com 28일(최종 업데이트 4.5시간 전) 클릭 1·노출 6·평균순위 35.7, 검색어 0행(표에 행 없음)이라 후보 없음, 단지명 검색어 0개. 전매제한·실거주·재당첨 가이드가 분양가상한제를 전제로 하지만 적용 지역·분양가 산정 방식을 다룬 글이 없어 선택. 주택법 §57①②③④⑤·§57의2①②·§58(시행 2026.9.8판) law.go.kr 크롬 확인(2026-12), 민간택지 지정 4개 구와 2026.9.15 기본형건축비 ㎡당 232만8천원(4.07%↑)은 SBS Biz 2026.9.14 보도로 확인. 출발 페이지 resale-ban 가이드 실거주 의무 문장에 링크 추가 | https://cheongyakkok.com/guide/price-cap.html |
+| 2026-12-10 | 공공분양 민영분양 차이 (7일차) | https://cheongyakkok.com/guide/public-vs-private.html | 0 | 0 | - (28일 표에 검색어 행 없음, 전체 0행) |
+| 2026-12-10 | 무주택세대구성원 기준 (14일차) | https://cheongyakkok.com/guide/household-member.html | 0 | 0 | - (28일 표에 검색어 행 없음, 전체 0행) |
